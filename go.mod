@@ -1,4 +1,4 @@
-module github.com/Shigugu/go-findjob
+module github.com/Shigugu/go-findajob
 
 go 1.26.0
 

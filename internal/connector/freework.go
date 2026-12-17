@@ -11,7 +11,7 @@ import (
 
 	"golang.org/x/net/html"
 
-	"github.com/Shigugu/go-findjob/internal/model"
+	"github.com/Shigugu/go-findajob/internal/model"
 )
 
 type FreeWork struct {
@@ -108,7 +108,7 @@ func matchesAny(url string, keywords []string) bool {
 
 func (f *FreeWork) fetchOffer(ctx context.Context, url, lastMod string) (model.Offer, error) {
 	req, _ := http.NewRequestWithContext(ctx, http.MethodGet, url, nil)
-	req.Header.Set("User-Agent", "go-findjob-bot/1.0")
+	req.Header.Set("User-Agent", "go-findajob-bot/1.0")
 	// sending your email address in a FROM header is a courtesy measure, so that you can be contacted by your crawling targets
 	// req.Header.Set("From", "<your_email_address>")
 	resp, err := f.Client.Do(req)

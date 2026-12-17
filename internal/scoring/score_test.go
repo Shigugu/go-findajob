@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Shigugu/go-findjob/internal/model"
+	"github.com/Shigugu/go-findajob/internal/model"
 )
 
 // defaultCriteria reproduit les défauts de internal/config.loadScoring().

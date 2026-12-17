@@ -7,11 +7,11 @@ import (
 	"os"
 	"time"
 
-	"github.com/Shigugu/go-findjob/internal/config"
-	"github.com/Shigugu/go-findjob/internal/connector"
-	"github.com/Shigugu/go-findjob/internal/deliver"
-	"github.com/Shigugu/go-findjob/internal/model"
-	"github.com/Shigugu/go-findjob/internal/store"
+	"github.com/Shigugu/go-findajob/internal/config"
+	"github.com/Shigugu/go-findajob/internal/connector"
+	"github.com/Shigugu/go-findajob/internal/deliver"
+	"github.com/Shigugu/go-findajob/internal/model"
+	"github.com/Shigugu/go-findajob/internal/store"
 )
 
 func main() {

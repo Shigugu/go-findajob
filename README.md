@@ -1,4 +1,4 @@
-# Go-findjob
+# Go-findajob
 
 This small Go tool helps me sort job offers matching my criteria among multiple job boards. This is made with an AI and a bit of my oversight.
 

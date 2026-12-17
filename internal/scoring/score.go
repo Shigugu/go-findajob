@@ -4,7 +4,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Shigugu/go-findjob/internal/model"
+	"github.com/Shigugu/go-findajob/internal/model"
 )
 
 // Criteria rassemble tous les paramètres du scoring. Ils sont chargés

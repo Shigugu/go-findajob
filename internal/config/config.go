@@ -7,8 +7,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Shigugu/go-findjob/internal/deliver"
-	"github.com/Shigugu/go-findjob/internal/scoring"
+	"github.com/Shigugu/go-findajob/internal/deliver"
+	"github.com/Shigugu/go-findajob/internal/scoring"
 )
 
 type Config struct {

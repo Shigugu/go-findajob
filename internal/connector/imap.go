@@ -14,7 +14,7 @@ import (
 	"github.com/emersion/go-imap/utf7"
 	"github.com/emersion/go-message/mail"
 
-	"github.com/Shigugu/go-findjob/internal/model"
+	"github.com/Shigugu/go-findajob/internal/model"
 )
 
 type IMAP struct {

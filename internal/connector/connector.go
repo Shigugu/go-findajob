@@ -3,7 +3,7 @@ package connector
 import (
 	"context"
 
-	"github.com/Shigugu/go-findjob/internal/model"
+	"github.com/Shigugu/go-findajob/internal/model"
 )
 
 // Fetcher est implémenté par chaque source (sitemap, IMAP, API...).

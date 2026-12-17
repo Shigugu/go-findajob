@@ -11,7 +11,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/Shigugu/go-findjob/internal/model"
+	"github.com/Shigugu/go-findajob/internal/model"
 )
 
 type Scored struct {
